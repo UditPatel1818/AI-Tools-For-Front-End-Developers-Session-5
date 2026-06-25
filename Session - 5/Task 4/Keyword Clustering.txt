@@ -1,0 +1,3 @@
+Task 4 - Keyword Clustering
+
+Keyword clustering is the process of grouping related keywords based on the same search intent. It helps organize website content so that one page can rank for multiple related search terms instead of just one. For a Swiggy-style food delivery website, keyword clustering improves content relevance, increases organic traffic, and helps search engines understand the website better.

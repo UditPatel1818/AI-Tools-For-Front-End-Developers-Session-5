@@ -1,0 +1,10 @@
+Task 3 - SEO-Friendly Alt Text
+Alt Text
+
+Fresh hot cheese pizza with melted mozzarella, crispy crust, tomatoes, olives, and herbs served on a wooden table for a food delivery app.
+
+::::::Code in Html::::::
+
+
+<img src="pizza.jpg"
+alt="Fresh hot cheese pizza with melted mozzarella, crispy crust, tomatoes, olives, and herbs served on a wooden table for a food delivery app.">
